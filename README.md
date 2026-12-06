@@ -4,21 +4,21 @@ A koi that has to be fed **3 times a day**. Every meal is a commit.
 
 ```
 ╭────────────────────────────────────────────╮
-│ ~ ~    ~     ~      ~~ ~ ~   ~~    ~~~  ~ ~│
-│  ~   ~~~  ~      ~ ~  ~  ~ ~    ~       ~  │
-│    o ~~    ~     ~  ~ ~~ ~ ~~ ~~ ~   ~     │
-│><(°>    ~ ~  ~  ~  ~~  ~~    ~~  ~  ~~  ~  │
-│~~~~     ~ ~~ ~~ ~   ~~ ~ ~~  ~   ~   ~~~~  │
-│ ~  ~  ~ ~ ~~  ~   ~ ~   ~ ~  ~  ~          │
+│   ~  ~     ~   ~~   ~~       ~   ~       ~ │
+│~     ~    ~~   ~~    ~  ~  ~  ~  ~  ~ ~~  ~│
+│            ~  ~   ~  ~  ~ ~   ~~  ~~    ~  │
+│  ~  ~   ~   ~   ~o~    ~          ~~   ~   │
+│    ~   ~     ><(°>  ~ ~   ~     ~~   ~ ~   │
+│~~~~         ~ ~        ~  ~~   ~  ~ ~~~~~~~│
 ╰────────────────────────────────────────────╯
 ```
 
 | | |
 |---|---|
-| meals eaten | 5 |
-| today | • (1/3) |
+| meals eaten | 6 |
+| today | • • (2/3) |
 | full-belly streak | 0 days |
 | length | 1 |
-| last fed | 2026-12-06 01:21 UTC |
+| last fed | 2026-12-06 16:42 UTC |
 
 Fed automatically by [`.github/workflows/feed.yml`](.github/workflows/feed.yml) at 08:00, 14:00 and 20:00 UTC, or by hand: `python feed.py && git commit -am feed && git push`.
